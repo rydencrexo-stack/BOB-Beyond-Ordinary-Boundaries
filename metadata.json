@@ -1,0 +1,6 @@
+{
+  "name": "BOB — Beyond Ordinary Boundaries",
+  "description": "Secure Human and Vehicle Intelligence Database Management System for authorized record managers and investigators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
